@@ -1,0 +1,8 @@
+{
+  "$comment": "Licence policy for everything that ends up in the app bundle. The app currently has ZERO third-party packages: it uses Apple frameworks and the system SQLite library only. Any Swift package (Package.resolved pin) or vendored folder must be approved here first, with its licence named; the notices file is a separate requirement.",
+  "allowedLicenses": ["MIT", "ISC", "BSD-2-Clause", "BSD-3-Clause", "Apache-2.0", "0BSD", "BlueOak-1.0.0", "CC0-1.0", "Zlib"],
+  "approvedPackages": [],
+  "devToolsNotShipped": [
+    { "name": "XcodeGen", "license": "MIT", "use": "generates the Xcode project from project.yml; not part of the build output" }
+  ]
+}
